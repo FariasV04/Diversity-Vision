@@ -13,7 +13,7 @@ function Racismo() {
         <div className={Styles.heroTexto}>
           <h1 className={Styles.titulo}>Racismo</h1>
           <p className={Styles.subtitulo}>
-            Indicadores oficiais de disparidade racial e canais imediatos de proteção legal.
+            Indicadores oficiais de disparidade racial e canais de apoio.
           </p>
           <div className={Styles.botoes}>
             <a className={Styles.botaoRoxo} href="#indicadores">Ver Indicadores</a>

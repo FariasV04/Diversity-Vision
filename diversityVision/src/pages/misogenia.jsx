@@ -12,7 +12,7 @@ function Misogenia() {
       <div className={Styles.hero}>
         <div className={Styles.heroTexto}>
           <h1 className={Styles.titulo}>Misoginia</h1>
-          <p className={Styles.subtitulo}>Prevenção à violência de gênero e proteção imediata.</p>
+          <p className={Styles.subtitulo}>Informação, luta e canais de apoio.</p>
           <div className={Styles.botoes}>
             <a className={Styles.botaoRoxo} href="#indicadores">Ver Indicadores</a>
             <a className={Styles.botaoClaro} href="#canais">Canais de Apoio</a>

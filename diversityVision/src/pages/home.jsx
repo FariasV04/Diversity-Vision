@@ -20,7 +20,7 @@ function Home() {
             Informação e <span className={Styles.destaque}>Proteção</span>.
           </h1>
           <p className={Styles.subtitulo}>
-            Dados independentes e acolhimento direto a serviço dos direitos civis.
+            Dados, acolhimento e Diversidade.
           </p>
           <div className={Styles.botoes}>
             <a className={Styles.botaoRoxo} href="#eixos">Ver Indicadores</a>

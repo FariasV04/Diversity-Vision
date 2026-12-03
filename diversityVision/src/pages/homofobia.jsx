@@ -13,7 +13,7 @@ function Homofobia() {
         <div className={Styles.heroTexto}>
           <h1 className={Styles.titulo}>Homofobia</h1>
           <p className={Styles.subtitulo}>
-            Monitoramento, suporte jurídico e canais de proteção emergencial.
+            Monitoramento, luta e canais de apoio.
           </p>
           <div className={Styles.botoes}>
             <a className={Styles.botaoRoxo} href="#indicadores">Ver Indicadores</a>
