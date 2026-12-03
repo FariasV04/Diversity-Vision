@@ -6,15 +6,15 @@ import { Link } from 'react-router-dom';
 function Header() {
   return (
     <header className={Style.header}>
-      <Link to="/home">
+      <Link to="/">
         <div className={Style.logoContainer}>
           <img src={logo} alt="Logo" className={Style.logo} />
         </div>
       </Link>
       
       <ul>
-        <li className={Style.navItem}><a href="/home">inicio</a></li>
-        <li className={Style.navItem}><a href="/home#eixos">Pilares Temáticos</a></li>
+        <li className={Style.navItem}><a href="/">inicio</a></li>
+        <li className={Style.navItem}><a href="#eixos">Pilares Temáticos</a></li>
         <li className={Style.navItem}><a href="/educativo">Guia Educativo</a></li>
         <li className={Style.navItem}><a href="#canais">Canais de Ajuda</a></li>
         <li className={Style.navItem}><a href="/biblioteca">Biblioteca</a></li>
