@@ -12,7 +12,7 @@ function App() {
     <main>
       <BrowserRouter>
         <Routes>
-          <Route path="/home" element={<Home />} />
+          <Route path="/" element={<Home />} />
           <Route path="/racismo" element={<Racismo />} />
           <Route path="/misogenia" element={<Misogenia />} />
           <Route path="/homofobia" element={<Homofobia />} />
