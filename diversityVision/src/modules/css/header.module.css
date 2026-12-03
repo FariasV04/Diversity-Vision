@@ -1,0 +1,114 @@
+.header {
+    width: 100%;
+    background-color: #FFFFFF;
+    min-height: 130px;
+    padding: 15px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 2%;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.24);
+
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.logoContainer {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    max-width: 90%;
+}
+
+.logo {
+    width: 360px;
+    height: auto;
+}
+
+/* seletores escopados no .header para não vazar para as outras páginas */
+.header ul {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 50px;
+}
+
+.header li {
+    width: 90%;
+}
+
+.header a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.buttonHelp {
+    width: 15%;
+    min-width: 150px;
+    height: 60px;
+    background-color: #5300B7;
+    border-radius: 3%;
+    border: none;
+    cursor: pointer;
+
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.buttonLogin {
+    width: 95px;
+    height: 65px;
+    background-color: #5300B7;
+    border-radius: 45%;
+    border: none;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.buttonLogin img {
+    width: 20px;
+    height: 20px;
+}
+
+/* ---------- Responsividade ---------- */
+@media (max-width: 1400px) {
+    .header ul { gap: 24px; }
+    .header a { font-size: 20px; }
+    .buttonHelp { font-size: 18px; height: 55px; }
+    .buttonLogin { width: 60px; height: 60px; }
+}
+
+@media (max-width: 1000px) {
+    .header {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+    .header ul {
+        order: 3;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 28px;
+    }
+    .header li { width: auto; }
+    .buttonHelp { width: auto; padding: 0 20px; }
+}
+
+@media (max-width: 560px) {
+    .header { padding: 10px; }
+    .header a { font-size: 17px; }
+    .header ul { gap: 10px 18px; }
+    .buttonHelp { font-size: 15px; height: 48px; min-width: 0; }
+    .buttonLogin { width: 48px; height: 48px; }
+}

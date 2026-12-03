@@ -1,0 +1,442 @@
+.page {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: #141a2e;
+  width: 100%;
+}
+
+/* ---------- Topo ---------- */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  width: 100%;
+  padding: 40px 5% 20px 5%;
+}
+
+.heroTexto {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.etiqueta {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #5700b8;
+  margin-bottom: 12px;
+}
+
+.titulo {
+  font-size: 98px;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.subtitulo {
+  font-size: 34px;
+  color: #4b5163;
+}
+
+.botoes {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.botaoRoxo {
+  background: #5700b8;
+  font-size: 26px;
+  color: #ffffff;
+  padding: 14px 22px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.botaoClaro {
+  background: #e4e4fb;
+  color: #5700b8;
+  font-size: 26px;
+  padding: 14px 22px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.heroDireita {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+}
+
+.heroImagem {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* ---------- Faixa lilás ---------- */
+.faixa {
+  background: #e7e7fb;
+  padding: 48px 24px;
+}
+
+.conteudo {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.cabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.rotulo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #5700b8;
+}
+
+.tituloSecao {
+  font-size: 42px;
+}
+
+.textoSecao {
+  font-size: 24px;
+  color: #4b5163;
+  margin-top: 8px;
+}
+
+.cards {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.card {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.cardTopo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.cardTitulo {
+  font-size: 34px;
+}
+
+.numero {
+  font-size: 52px;
+  font-weight: bold;
+  color: #5700b8;
+}
+
+.texto {
+  font-size: 24px;
+  color: #4b5163;
+}
+
+.link {
+  font-size: 24px;
+  font-weight: bold;
+  color: #5700b8;
+  text-decoration: none;
+}
+
+
+.bloco {
+  width: 100%;
+  padding: 48px 24px;
+}
+
+.textoIntro {
+  font-size: 26px;
+  line-height: 1.5;
+  color: #4b5163;
+  max-width: 900px;
+  margin-bottom: 32px;
+}
+
+.linhaTempo {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.marco {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 20px 24px;
+  background: #f2f2fd;
+  border-radius: 12px;
+}
+
+.marcoAno {
+  min-width: 120px;
+  font-size: 40px;
+  font-weight: bold;
+  color: #5700b8;
+}
+
+.marcoCorpo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.marcoTitulo {
+  font-size: 30px;
+}
+
+.marcoTexto {
+  font-size: 22px;
+  line-height: 1.4;
+  color: #4b5163;
+}
+
+.cardClaro {
+  background: #f2f2fd;
+  box-shadow: none;
+}
+
+.citacao {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  margin-top: 40px;
+  padding: 40px;
+  background: #5700b8;
+  color: #ffffff;
+  border-radius: 12px;
+}
+
+.citacaoTexto {
+  font-size: 38px;
+  line-height: 1.3;
+  font-weight: bold;
+}
+
+.citacaoAutor {
+  font-size: 22px;
+}
+
+
+/* ---------- Contatos ---------- */
+.contatos {
+  width: 100%;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.tituloContato {
+  font-size: 62px;
+}
+
+.textoContato {
+  font-size: 28px;
+  color: #4b5163;
+}
+
+.contatoCards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 48px;
+  width: 100%;
+}
+
+.contatoCard {
+  flex: 1 1 300px;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 24px;
+  background: #f2f2fd;
+  border-radius: 12px;
+}
+
+.botaoContato {
+  align-self: stretch;
+  margin-top: auto;
+  padding: 12px;
+  background: #5700b8;
+  color: #ffffff;
+  font-size: 24px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+}
+
+.botaoContatoClaro {
+  background: #e4e4fb;
+  color: #5700b8;
+}
+
+.botaoPerigo {
+  background: #c62828;
+  color: #ffffff;
+}
+
+/* ---------- Extras: Misoginia ---------- */
+.rotuloPerigo {
+  color: #c62828;
+}
+
+.fonteAside {
+  font-size: 20px;
+  font-weight: bold;
+  color: #4b5163;
+  max-width: 420px;
+}
+
+.rotuloContato {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #5700b8;
+}
+
+.contatos {
+  width: 100%;
+  margin: 0 auto;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.tituloContato {
+  font-size: 82px;
+}
+
+.textoContato {
+  font-size: 28px;
+}
+
+.contatoCards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 84px;
+  margin-top: 84px;
+  width: 100%;
+}
+
+.contatoCard {
+  flex: 1 1 300px;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 24px;
+  background: #f2f2fd;
+  border-radius: 12px;
+}
+
+.iconeContato {
+  width: 40px;
+  height: 40px;
+}
+
+.botaoContato {
+  align-self: stretch;
+  margin-top: 8px;
+  padding: 12px;
+  background: #5700b8;
+  color: #ffffff;
+  border-radius: 4px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  font-size: 24px;
+}
+
+/* ---------- Responsividade ---------- */
+@media (max-width: 1100px) {
+  .hero { gap: 30px; }
+  .titulo { font-size: 72px; }
+  .subtitulo { font-size: 28px; }
+  .heroImagem { height: 480px; }
+  .tituloSecao { font-size: 36px; }
+  .tituloContato { font-size: 48px; }
+}
+
+@media (max-width: 860px) {
+  .hero { flex-direction: column; gap: 30px; padding: 30px 5% 20px 5%; }
+  .heroTexto, .heroDireita { width: 100%; }
+  .titulo { font-size: 56px; }
+  .subtitulo { font-size: 24px; }
+  .etiqueta { font-size: 18px; }
+  .heroImagem { height: 340px; }
+  .faixa { padding: 36px 16px; }
+  .conteudo { width: 100%; }
+  .cabecalho { flex-direction: column; align-items: flex-start; }
+  .cards { flex-direction: column; }
+  .card { flex: 1 1 auto; }
+  .cardTitulo { font-size: 28px; }
+  .numero { font-size: 42px; }
+  .texto, .link { font-size: 20px; }
+  .contatos { padding: 36px 16px; }
+  .tituloContato { font-size: 38px; }
+  .textoContato { font-size: 20px; }
+  .contatoCards { gap: 20px; margin-top: 32px; }
+  .contatoCard { flex: 1 1 100%; max-width: 100%; }
+}
+
+@media (max-width: 860px) {
+  .bloco { padding: 36px 16px; }
+  .textoIntro { font-size: 20px; }
+  .marco { flex-direction: column; gap: 8px; padding: 16px; }
+  .marcoAno { font-size: 32px; min-width: 0; }
+  .marcoTitulo { font-size: 24px; }
+  .marcoTexto { font-size: 18px; }
+  .citacao { padding: 24px; }
+  .citacaoTexto { font-size: 26px; }
+  .citacaoAutor { font-size: 18px; }
+}
+
+@media (max-width: 560px) {
+  .citacaoTexto { font-size: 22px; }
+}
+
+@media (max-width: 560px) {
+  .titulo { font-size: 42px; }
+  .subtitulo { font-size: 20px; }
+  .botoes { flex-direction: column; }
+  .botaoRoxo, .botaoClaro { text-align: center; font-size: 22px; }
+  .tituloSecao { font-size: 28px; }
+  .rotulo { font-size: 16px; }
+  .heroImagem { height: 260px; }
+}
